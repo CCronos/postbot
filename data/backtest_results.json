@@ -62,7 +62,7 @@
   {
     "handle": "elonmusk",
     "n_windows": 57,
-    "n_posts": 15739,
+    "n_posts": 15763,
     "overdispersion": 22.86,
     "mae_pct_25": 23.1,
     "bias_pct_25": 8.9,
@@ -86,10 +86,10 @@
   {
     "handle": "realDonaldTrump",
     "n_windows": 46,
-    "n_posts": 7082,
-    "overdispersion": 33.55,
+    "n_posts": 7096,
+    "overdispersion": 33.54,
     "mae_pct_25": 40.1,
-    "bias_pct_25": 22.8,
+    "bias_pct_25": 22.9,
     "mae_pct_50": 31.1,
     "bias_pct_50": 16.6,
     "mae_pct_75": 12.3,
