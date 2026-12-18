@@ -62,14 +62,14 @@
   {
     "handle": "elonmusk",
     "n_windows": 58,
-    "n_posts": 16324,
-    "overdispersion": 22.62,
-    "mae_pct_25": 23.2,
-    "bias_pct_25": 9.0,
-    "mae_pct_50": 19.2,
-    "bias_pct_50": 6.7,
+    "n_posts": 16354,
+    "overdispersion": 22.58,
+    "mae_pct_25": 23.3,
+    "bias_pct_25": 9.1,
+    "mae_pct_50": 19.3,
+    "bias_pct_50": 6.8,
     "mae_pct_75": 11.5,
-    "bias_pct_75": 3.6
+    "bias_pct_75": 3.8
   },
   {
     "handle": "khamenei_ir",
