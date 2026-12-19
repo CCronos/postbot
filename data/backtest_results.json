@@ -61,15 +61,15 @@
   },
   {
     "handle": "elonmusk",
-    "n_windows": 58,
-    "n_posts": 16402,
-    "overdispersion": 22.53,
-    "mae_pct_25": 23.3,
-    "bias_pct_25": 9.3,
-    "mae_pct_50": 19.3,
-    "bias_pct_50": 6.9,
-    "mae_pct_75": 11.6,
-    "bias_pct_75": 3.9
+    "n_windows": 59,
+    "n_posts": 16423,
+    "overdispersion": 22.25,
+    "mae_pct_25": 23.2,
+    "bias_pct_25": 8.9,
+    "mae_pct_50": 19.1,
+    "bias_pct_50": 6.6,
+    "mae_pct_75": 11.5,
+    "bias_pct_75": 3.7
   },
   {
     "handle": "khamenei_ir",
