@@ -62,14 +62,14 @@
   {
     "handle": "elonmusk",
     "n_windows": 60,
-    "n_posts": 17082,
-    "overdispersion": 22.13,
-    "mae_pct_25": 23.6,
-    "bias_pct_25": 9.3,
+    "n_posts": 17140,
+    "overdispersion": 22.05,
+    "mae_pct_25": 23.7,
+    "bias_pct_25": 9.5,
     "mae_pct_50": 19.4,
-    "bias_pct_50": 6.9,
-    "mae_pct_75": 11.5,
-    "bias_pct_75": 3.9
+    "bias_pct_50": 7.2,
+    "mae_pct_75": 11.6,
+    "bias_pct_75": 4.2
   },
   {
     "handle": "khamenei_ir",
@@ -86,7 +86,7 @@
   {
     "handle": "realDonaldTrump",
     "n_windows": 50,
-    "n_posts": 7381,
+    "n_posts": 7383,
     "overdispersion": 34.0,
     "mae_pct_25": 41.7,
     "bias_pct_25": 24.2,
